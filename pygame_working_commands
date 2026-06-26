@@ -1,0 +1,12 @@
+
+
+python3 -m venv .venv ---> creates work station 
+source .venv/bin/activate ---> activates it 
+
+pip install pygame-ce
+
+
+
+To open Docs ---
+
+python -m pygame.docs
